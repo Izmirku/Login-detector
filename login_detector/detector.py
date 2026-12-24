@@ -23,7 +23,7 @@ with open("sample_auth.log") as file:
         elif "Accepted password" in line:
             ip = get_ip(line.split())
             if failures.get(ip,0) >= limit:
-                print(f"ALERT ALERT this {ip} has guessed the password")
+                print(f"ALERT ALERT this {ip} may have guessed the password")
             
 
     
