@@ -12,6 +12,7 @@ Dec 24 09:02:21 myserver sshd[1010]: Accepted password for anna from 192.0.2.10 
 ## How to run
 
 ```bash
+cd login_detector
 python3 detector.py
 ```
 
