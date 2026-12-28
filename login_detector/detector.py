@@ -63,7 +63,7 @@ print(f"Total failed logins: {count}")
 
 for ip,value in failures.items():
     print(f"IP : {ip} , Count {len(value)}" )
-    print(f"First failure : {value[0]}\n")
+    print(f"First failure : {value[0]}")
     print(f"Last failure : {value[-1]}\n")
 for ip,value in failures.items():
     if is_attack(value):
